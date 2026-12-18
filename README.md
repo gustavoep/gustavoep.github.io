@@ -21,4 +21,4 @@ Este repositório contém o código-fonte (`index.html`) do meu portfólio, apre
 * GitHub Pages
 
 ---
-📫 **Contato:** [GitHub](https://github.com/gustavoep) • [LinkedIn](https://linkedin.com/in/seu-usuario) • [E-mail](mailto:seuemail@exemplo.com)
+📫 **Contato:** [GitHub](https://github.com/gustavoep) • [LinkedIn](https://linkedin.com/in/gustavoep) • [E-mail](mailto:gustavoep@usp.br)
